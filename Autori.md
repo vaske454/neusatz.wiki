@@ -1,0 +1,1 @@
+View koji prikazuje title svakog autora. Svaki autor ima title,sliku,o autoru, slike knjiga (koje je reference na knjige), godina izdavanja knjige i cena.
