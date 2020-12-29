@@ -1,0 +1,1 @@
+Kratak opis knjige, sliku, ime autora. Ispod slike imamo polje za unos kolicine. Sve knjige su na jednoj stranici. Na dnu imamo formu za unos imena i prezimena, emaila, ulice i broja, postanskog broja, grad i PAK (opciono je PAK) i naravno, dugme porucujem. Za ovo cemo koristiti commerce module.
