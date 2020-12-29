@@ -1,0 +1,1 @@
+Obican kontent tipa koji ima polja za unos imena, mejla, predmet, message i dugme. Svako polje mora da se popuni pre nego sto se klikne na dugme.
