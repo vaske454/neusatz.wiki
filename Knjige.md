@@ -1,0 +1,3 @@
+Knjige su takodje jedan view i ovoga puta selektovaacemo greed (probacemo s tim). U jednom redu ima 6 knjiga i sortirano je od najnovije do najstarije (tj. po datumu izdavanja). View prikazuje sliku,godinu izdavanja i autora (koji je referenca na content autor).
+
+Sto se tice samog content type-a knjiga ima sliku,autora, translate tj ko je preveo knjigu, Brosiran povez (i za to cemo imati poseban content tip), cenu, godinu izdavanja, ISBN, latinica/cirilica (samo pise kako je napisana knjiga), opis i pdf fajl knjige.
